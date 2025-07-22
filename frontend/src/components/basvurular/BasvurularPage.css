@@ -1,0 +1,54 @@
+/* Başvurular Page */
+.basvurular-page {
+  min-height: 80vh;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.breadcrumb-item {
+  color: #6c757d;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.breadcrumb-item:hover:not(.active) {
+  color: #007bff;
+  text-decoration: underline;
+}
+
+.breadcrumb-item.active {
+  color: #495057;
+  font-weight: 600;
+  cursor: default;
+}
+
+.breadcrumb-separator {
+  margin: 0 10px;
+  color: #dee2e6;
+  font-weight: bold;
+}
+
+/* Page Content */
+.page-content {
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .breadcrumb {
+    font-size: 12px;
+  }
+  
+  .breadcrumb-separator {
+    margin: 0 5px;
+  }
+} 

@@ -1,0 +1,16 @@
+# Node.js / React
+frontend/node_modules/
+frontend/build/
+.DS_Store
+npm-debug.log
+yarn-error.log
+
+# Python / Django
+backend/venv/
+backend/__pycache__/
+backend/db.sqlite3
+*.pyc
+
+# IDE / Editor dosyaları
+.vscode/
+.idea/
